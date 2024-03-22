@@ -1,1 +1,2 @@
 - <a href="https://pypi.org/project/mkdocs-link-embeds-plugin/">Pypi Package</a>
+- <a href="https://aetherinox.github.io/mkdocs-link-embeds/">Documentation</a>
