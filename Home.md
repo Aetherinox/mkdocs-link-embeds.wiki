@@ -2,7 +2,7 @@
 
 <div align="center">
 
-View out official documentation by clicking the button below. It is updated every 12 hours.
+View the official documentation by clicking the button below. It is updated every 12 hours.
 
 <br />
 
