@@ -1,0 +1,1 @@
+- <a href="https://pypi.org/project/mkdocs-link-embeds-plugin/">Pypi Package</a>
